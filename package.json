@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "jest"
+    "test": "jest __Test__/**/*.spec.js",
+    "functional": "jest __Test__/functional/**/*.spec.js",
+    "contract": "jest __Test__/contract/**/*.contract.spec.js"
   },
   "author": "",
   "license": "ISC",

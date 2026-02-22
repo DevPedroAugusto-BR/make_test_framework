@@ -1,6 +1,6 @@
-import { getRequest } from "../../../src/helpers/request";
-import { validateSchema } from "../../../src/helpers/schemaValidator";
-const schema = require("../../../src/schema/products.schema.json");
+import { getRequest } from "../../src/helpers/request";
+import { validateSchema } from "../../src/helpers/schemaValidator";
+const schema = require("../../src/schema/products.schema.json");
 import dotenv from 'dotenv';
 
 dotenv.config();
