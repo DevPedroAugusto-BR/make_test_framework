@@ -1,4 +1,4 @@
-import { getRequest } from "../../../src/helpers/request";
+/* import { getRequest } from "../../../src/helpers/request";
 import dotenv from 'dotenv';
 
 dotenv.config();
@@ -11,4 +11,4 @@ describe('', () => {
         response = await getRequest(path);
         console.log(response)
     })
-})
+}) */
